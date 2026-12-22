@@ -1494,7 +1494,7 @@ _iub.csConfiguration = {"lang":"en","preferenceCookie":{"expireAfter":180},"site
     if (window.scrollY < h * 0.9) onMove(e.clientX, e.clientY);
   }, { passive: true });
 
-  var card = document.querySelector("[data-gl-helmet="hover"], .home-hero-next-race-w");
+  var card = document.querySelector("[data-gl-helmet='hover'], .home-hero-next-race-w");
   if (card) {
     card.addEventListener("mouseenter", function() { cardHover = true; });
     card.addEventListener("mouseleave", function() { cardHover = false; });
