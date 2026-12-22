@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CurrentBody Skin LED Red Light Therapy Face Mask: Series 3 | Redesign Concept</title>
+  <meta name="description" content="Personalised LED face mask for advanced anti-ageing, clearing and brightening. 6 clinically proven wavelengths, 750 Veritace®-certified LEDs, and MyDose™ technology.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141312'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23D92B2B'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Sleek Auto-Dismissing Preloader Curtain -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-brand">CurrentBody</div>
+    <div class="preloader-bar"></div>
+    <div class="preloader-meta">Series 3 · 633nm – 1072nm · 750 Veritace® LEDs</div>
+  </div>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <p>Order by 23 December for UK Christmas delivery · International US / EU delivery available</p>
+    <button type="button" class="announcement-compare" id="openCompareTop">Compare Series 2 vs Series 3 →</button>
+  </div>
+
+  <!-- Sticky Editorial Navigation -->
+  <header class="site-nav" id="siteNav">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand-mark" aria-label="CurrentBody Skin Series 3 Home">
+        <span>CurrentBody</span>
+        <span class="brand-mark-sub">SKIN // S3</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#hero">Transform</a>
+        <a href="#wavelengths">Wavelengths</a>
+        <a href="#presets">Presets</a>
+        <a href="#mydose">MyDose™</a>
+        <a href="#results">Results</a>
+        <a href="#clinical">Clinical Proof</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQs</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#shop" class="btn btn-primary btn-sm btn-shop-nav">Shop Series 3 — £499.99</a>
+        <button type="button" class="basket-btn" id="openBasketBtn" aria-label="Open Basket">
+          <span>Basket</span>
+          <span class="basket-count" id="basketCount">0</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu">
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+            <line y1="1.5" x2="16" y2="1.5" stroke="currentColor" stroke-width="1.5"/>
+            <line y1="10.5" x2="16" y2="10.5" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <div class="mobile-nav-head">
+      <span class="brand-mark">CurrentBody <span class="brand-mark-sub">S3</span></span>
+      <button type="button" class="close-btn" id="closeMobileNav" style="border-color:rgba(245,243,238,0.3);color:#fff;" aria-label="Close menu">×</button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="#hero">Transform</a>
+      <a href="#shop">Pick Your Product</a>
+      <a href="#wavelengths">Wavelengths</a>
+      <a href="#presets">4 Preset Modes</a>
+      <a href="#mydose">MyDose™</a>
+      <a href="#results">Before &amp; Afters</a>
+      <a href="#clinical">Clinical Proof</a>
+      <a href="#reviews">Reviews &amp; Q&amp;A</a>
+      <a href="#faq">FAQs &amp; Safety</a>
+    </div>
+    <div>
+      <a href="#shop" class="btn btn-accent btn-full">Shop Series 3 — £499.99</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- =====================================================================
+         HERO — LANDO-STYLE INTERACTIVE SWIPE BEFORE & AFTER REVEAL
+         ===================================================================== -->
+    <section class="hero" id="hero">
+      <canvas id="topoCanvas" aria-hidden="true"></canvas>
+
+      <div class="hero-inner">
+        <!-- Left Editorial Block -->
+        <div class="hero-copy">
+          <span class="eyebrow">Series 3 · Multi-Light LED Therapy</span>
+          <h1 class="hero-title">
+            Light that
+            <span class="serif-italic">rewrites</span>
+            skin.
+          </h1>
+          <p class="hero-subtitle">
+            <strong>LED Red Light Therapy Face Mask: Series 3.</strong>
+            Personalised LED face mask for advanced anti-ageing, clearing and brightening — powered by MyDose™ and 750 Veritace®-certified LEDs.
+          </p>
+
+          <a href="#reviews" class="hero-rating">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span>4.6 / 5 · 4,419 Reviews · 94% Recommend</span>
+          </a>
+
+          <div class="hero-ctas">
+            <a href="#shop" class="btn btn-primary">Shop Series 3 — £499.99</a>
+            <a href="#clinical" class="btn btn-secondary">Clinical Proof</a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Headline clinical metrics">
+            <div class="hero-metric">
+              <div class="hero-metric-val">−37%</div>
+              <div class="hero-metric-label">Wrinkles in 8 weeks*</div>
+            </div>
+            <div class="hero-metric">
+              <div class="hero-metric-val">+57%</div>
+              <div class="hero-metric-label">Plumpness &amp; elasticity*</div>
+            </div>
+            <div class="hero-metric">
+              <div class="hero-metric-val">750</div>
+              <div class="hero-metric-label">Veritace® LED bulbs</div>
+            </div>
+            <div class="hero-metric">
+              <div class="hero-metric-val">6</div>
+              <div class="hero-metric-label">Clinically proven nm</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Centerpiece Interactive Cursor/Swipe Reveal Stage -->
+        <div class="hero-stage-col">
+          <div class="reveal-stage" id="revealStage" role="img" aria-label="Interactive before and after facial skin transformation canvas. Swipe or drag across the portrait to reveal results or the fitted LED mask.">
+            <canvas id="revealCanvas"></canvas>
+
+            <div class="reveal-hint">
+              <span class="stage-tag" id="stageLeftTag">Before · Day 0</span>
+              <span class="stage-tag is-after" id="stageRightTag">Swipe → After</span>
+            </div>
+
+            <div class="split-handle" id="splitHandle" aria-hidden="true">
+              <div class="split-handle-knob">↔</div>
+            </div>
+
+            <div class="reveal-instruction" id="revealInstruction">
+              Move or swipe across face to reveal
+            </div>
+          </div>
+
+          <div class="reveal-controls" role="tablist" aria-label="Hero reveal mode">
+            <button type="button" class="mode-btn is-active" data-reveal-mode="fluid" id="modeFluidBtn" role="tab" aria-selected="true">Fluid Swipe</button>
+            <button type="button" class="mode-btn" data-reveal-mode="mask" id="modeMaskBtn" role="tab" aria-selected="false">LED Mask X-Ray</button>
+            <button type="button" class="mode-btn" data-reveal-mode="split" id="modeSplitBtn" role="tab" aria-selected="false">Split Lens</button>
+            <button type="button" class="mode-btn" id="revealResetBtn">Reveal All</button>
+          </div>
+        </div>
+
+        <!-- Right Floating Series 3 Hardware Card -->
+        <aside class="hero-device-card" aria-label="Series 3 quick purchase card">
+          <div class="hero-device-img">
+            <img src="assets/currentbody/mask-front.png" alt="CurrentBody Skin LED Red Light Therapy Face Mask Series 3">
+          </div>
+          <div>
+            <div class="hero-device-head">
+              <span class="hero-device-title">Series 3 Mask</span>
+              <span class="hero-device-price">£499.99</span>
+            </div>
+            <p style="font-size:0.78rem;color:var(--ink-muted);margin-top:0.2rem;">6 wavelengths · MyDose™ · App connected</p>
+          </div>
+          <div class="hero-device-specs">
+            <span>415–1072NM</span>
+            <span>10 MIN · 3–5×/WK</span>
+          </div>
+          <div class="hero-device-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="heroQuickAddBtn">Add to Basket</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="heroCompareBtn">Compare</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         INFINITE MARQUEE PROOF STRIP
+         ===================================================================== -->
+    <div class="marquee-band" aria-label="Key product guarantees">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-item">Veritace® Guarantee <span class="marquee-dot"></span></span>
+          <span class="marquee-item">MyDose™ Technology <span class="marquee-dot"></span></span>
+          <span class="marquee-item">Best-Fit For Every Face <span class="marquee-dot"></span></span>
+          <span class="marquee-item">Clinically Proven Wavelengths <span class="marquee-dot"></span></span>
+          <span class="marquee-item">10-Minute Sessions <span class="marquee-dot"></span></span>
+          <span class="marquee-item">750 Veritace®-Certified LEDs <span class="marquee-dot"></span></span>
+          <span class="marquee-item">Results In 8 Weeks* <span class="marquee-dot"></span></span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span class="marquee-item">Veritace® Guarantee <span class="marquee-dot"></span></span>
+          <span class="marquee-item">MyDose™ Technology <span class="marquee-dot"></span></span>
+          <span class="marquee-item">Best-Fit For Every Face <span class="marquee-dot"></span></span>
+          <span class="marquee-item">Clinically Proven Wavelengths <span class="marquee-dot"></span></span>
+          <span class="marquee-item">10-Minute Sessions <span class="marquee-dot"></span></span>
+          <span class="marquee-item">750 Veritace®-Certified LEDs <span class="marquee-dot"></span></span>
+          <span class="marquee-item">Results In 8 Weeks* <span class="marquee-dot"></span></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================================================
+         PURCHASE & BUNDLE STUDIO (#shop)
+         ===================================================================== -->
+    <section class="section-pad theme-light" id="shop">
+      <div class="container">
+        <div class="shop-grid">
+          <!-- Left Sticky Visual Stage -->
+          <div class="shop-visual-col">
+            <div class="shop-main-stage" id="shopMainStage">
+              <span class="shop-sku-tag" id="shopSkuTag">SKU · CBD-MK-110I</span>
+              <img src="assets/currentbody/mask-front.png" alt="LED Red Light Therapy Face Mask: Series 3" id="shopMainImg">
+            </div>
+            <div class="shop-thumbs" id="shopThumbs" aria-label="Product gallery thumbnails">
+              <button type="button" class="shop-thumb is-active" data-src="assets/currentbody/mask-front.png" data-photo="false" aria-label="Series 3 Mask front view">
+                <img src="assets/currentbody/mask-front.png" alt="Series 3 Mask front">
+              </button>
+              <button type="button" class="shop-thumb is-photo" data-src="assets/currentbody/hero-app-mask.png" data-photo="true" aria-label="Woman wearing mask with app">
+                <img src="assets/currentbody/hero-app-mask.png" alt="Series 3 with CurrentBody app">
+              </button>
+              <button type="button" class="shop-thumb is-photo" data-src="assets/currentbody/lifestyle-mirror.png" data-photo="true" aria-label="Mask emitting red and green light">
+                <img src="assets/currentbody/lifestyle-mirror.png" alt="Mask emitting multi-light wavelengths">
+              </button>
+              <button type="button" class="shop-thumb is-photo" data-src="assets/currentbody/model-detail-1.png" data-photo="true" aria-label="Close-up fit detail">
+                <img src="assets/currentbody/model-detail-1.png" alt="Flexible silicone fit">
+              </button>
+              <button type="button" class="shop-thumb is-photo" data-src="assets/currentbody/model-detail-2.png" data-photo="true" aria-label="Lifestyle wearing mask">
+                <img src="assets/currentbody/model-detail-2.png" alt="Series 3 chin strap coverage">
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Bundle Configurator -->
+          <div class="shop-config-col">
+            <div class="shop-header">
+              <span class="eyebrow">Pick Your Product</span>
+              <h2>LED Red Light Therapy Face Mask: <span class="serif-italic">Series 3</span></h2>
+              <p class="section-sub">Choose the standalone flagship mask, expand full neck &amp; décolletage coverage, or pair with our hydration boosting essentials.</p>
+            </div>
+
+            <div class="bundle-list" id="bundleList" role="radiogroup" aria-label="Product bundles">
+              <button type="button" class="bundle-option is-selected" data-bundle="mask" role="radio" aria-checked="true">
+                <div class="bundle-option-thumb"><img src="assets/currentbody/mask-front.png" alt=""></div>
+                <div>
+                  <div class="bundle-option-name">LED Red Light Face Mask: Series 3</div>
+                  <div class="bundle-option-meta">Flagship 6-wavelength mask · 750 LEDs · MyDose™</div>
+                </div>
+                <div class="bundle-option-price">£499.99</div>
+              </button>
+
+              <button type="button" class="bundle-option" data-bundle="face-neck" role="radio" aria-checked="false">
+                <div class="bundle-option-thumb"><img src="assets/currentbody/bundle-face-neck.png" alt=""></div>
+                <div>
+                  <div class="bundle-option-name">LED Face &amp; Neck Kit: Series 3</div>
+                  <div class="bundle-option-meta">Full face, neck &amp; chest kit · <span class="bundle-save">Save £94.99</span></div>
+                </div>
+                <div class="bundle-option-price">
+                  £854.99
+                  <span class="bundle-compare-price">£949.98</span>
+                </div>
+              </button>
+
+              <button type="button" class="bundle-option" data-bundle="hydration" role="radio" aria-checked="false">
+                <div class="bundle-option-thumb"><img src="assets/currentbody/bundle-hydration.png" alt=""></div>
+                <div>
+                  <div class="bundle-option-name">Hydration Boosting Bundle</div>
+                  <div class="bundle-option-meta">Mask + 5× Hydrogels + Green Tea Serum · <span class="bundle-save">Save £28.94</span></div>
+                </div>
+                <div class="bundle-option-price">
+                  £556.99
+                  <span class="bundle-compare-price">£585.93</span>
+                </div>
+              </button>
+            </div>
+
+            <div class="shop-buy-row">
+              <div class="qty-picker" aria-label="Quantity selector">
+                <button type="button" id="qtyMinus" aria-label="Decrease quantity">−</button>
+                <span id="qtyValue">1</span>
+                <button type="button" id="qtyPlus" aria-label="Increase quantity">+</button>
+              </div>
+              <button type="button" class="btn btn-primary btn-full" id="addToBasketBtn">
+                Add to Basket — £499.99
+              </button>
+            </div>
+
+            <div class="payment-row" aria-label="Accepted payment methods">
+              <span class="pay-tag">VISA</span>
+              <span class="pay-tag">MASTERCARD</span>
+              <span class="pay-tag">MAESTRO</span>
+              <span class="pay-tag">AMEX</span>
+              <span class="pay-tag">PAYPAL</span>
+              <span class="pay-tag">AMAZON PAY</span>
+              <span class="pay-tag">KLARNA</span>
+              <span class="pay-tag">CLEARPAY</span>
+              <span class="pay-tag">APPLE PAY</span>
+              <span class="pay-tag">GOOGLE PAY</span>
+            </div>
+
+            <div class="box-contents">
+              <h3><span>What's in the Box?</span><span id="boxCountLabel">6 items</span></h3>
+              <ul class="box-items" id="boxItemsList"></ul>
+            </div>
+
+            <div class="delivery-box">
+              <strong>Delivery &amp; Sensitivity Guarantee</strong>
+              <div class="delivery-row"><span>Standard Delivery (UK &amp; US tracked)</span><span>£4.00 · Est. Mon Dec 28</span></div>
+              <div class="delivery-row"><span>Express Tracked Delivery</span><span>£12.50 · Est. Mon Dec 28</span></div>
+              <div class="delivery-row"><span>24h Sensitivity Test Return Policy</span><span>14-day full refund</span></div>
+            </div>
+
+            <div>
+              <span class="mono" style="color:var(--ink-muted);display:block;margin-bottom:0.75rem;">What You Need To Know</span>
+              <ul class="know-list">
+                <li><strong>Red light therapy reverses visible signs of ageing:</strong> reducing wrinkles by 37% and improving plumpness by 57% in 8 weeks*.</li>
+                <li><strong>MyDose™</strong> gives you full control over every LED — choose wavelengths and MyDose™ automatically calculates the optimal dose for your skin.</li>
+                <li><strong>6 clinically proven wavelengths:</strong> red (633nm), near-infrared (830nm)<sup>1</sup>, deep near-infrared (1072nm)<sup>1</sup>, blue (415nm), green (532nm) and yellow (590nm).</li>
+                <li><strong>4 clinician-approved preset modes</strong> or build personalised treatments via the CurrentBody app (iOS &amp; Android).</li>
+                <li><strong>Best-fit flexible silicone shape</strong> with a chin strap for maximum light coverage.</li>
+                <li><strong>Veritace® guarantees clinical quality</strong> — every single LED is tested to emit the exact wavelength proven in research.</li>
+              </ul>
+            </div>
+
+            <div class="accordion">
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger" aria-expanded="false">
+                  <span>How to choose the best LED face mask?</span>
+                  <span class="accordion-icon">+</span>
+                </button>
+                <div class="accordion-panel">
+                  <div class="accordion-panel-inner">
+                    Look for four clinical benchmarks: <strong>1) Wavelength accuracy</strong> (verified by end-to-end testing like Veritace®); <strong>2) Coverage consistency</strong> (flexible medical-grade liquid silicone with chin strap sits closer to facial contours than rigid shells); <strong>3) Calibrated power</strong> (Series 3 delivers clinically optimal energy density, ~18 J/cm² over 10 minutes); and <strong>4) LED quality &amp; density</strong> (750 individually tested bulbs on Series 3 vs 236 on Series 2).
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6 WAVELENGTHS SPECTRUM LAB (#wavelengths — Dark Section)
+         ===================================================================== -->
+    <section class="section-pad theme-dark" id="wavelengths">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">Optical Spectrum Engineering</span>
+          <h2 class="section-title">Clinically proven wavelengths<br>for <span class="serif-italic">visible</span> results.</h2>
+          <p class="section-sub" style="margin-top:1rem;">6 clinically recognised wavelengths calibrated to target exact biological depths from surface blemishes to 10mm deep subcutaneous collagen renewal.</p>
+        </div>
+
+        <div class="wl-grid">
+          <!-- Interactive Wavelength Tabs -->
+          <div class="wl-selector" id="wlSelector" role="tablist" aria-label="6 LED wavelengths"></div>
+
+          <!-- Visual Cross-Section + Video Demo -->
+          <div class="wl-visual-panel">
+            <div class="wl-detail-card">
+              <div class="wl-detail-top">
+                <h3 class="wl-detail-title" id="wlDetailTitle">Red · 633nm</h3>
+                <span class="wl-detail-stat" id="wlDetailStat">+26.8% Brightness</span>
+              </div>
+              <p class="wl-detail-desc" id="wlDetailDesc"></p>
+
+              <!-- Dynamic Skin Penetration Cross-Section SVG -->
+              <div class="skin-cross-section">
+                <svg viewBox="0 0 600 220" role="img" aria-label="Skin layer light penetration depth diagram">
+                  <!-- Skin layers -->
+                  <rect x="0" y="34" width="600" height="44" fill="#2A2422"/>
+                  <rect x="0" y="78" width="600" height="68" fill="#1F1A1B"/>
+                  <rect x="0" y="146" width="600" height="74" fill="#151417"/>
+                  <!-- Layer Dividers -->
+                  <line x1="0" y1="34" x2="600" y2="34" stroke="rgba(245,243,238,0.22)" stroke-width="1"/>
+                  <line x1="0" y1="78" x2="600" y2="78" stroke="rgba(245,243,238,0.12)" stroke-dasharray="4 4"/>
+                  <line x1="0" y1="146" x2="600" y2="146" stroke="rgba(245,243,238,0.12)" stroke-dasharray="4 4"/>
+                  <!-- Layer Labels -->
+                  <text x="16" y="22" fill="rgba(245,243,238,0.55)" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1">SURFACE · 0 MM</text>
+                  <text x="16" y="59" fill="rgba(245,243,238,0.65)" font-family="JetBrains Mono, monospace" font-size="10">EPIDERMIS (TONE &amp; BLEMISHES)</text>
+                  <text x="16" y="116" fill="rgba(245,243,238,0.65)" font-family="JetBrains Mono, monospace" font-size="10">DERMIS (COLLAGEN &amp; ELASTIN)</text>
+                  <text x="16" y="186" fill="rgba(245,243,238,0.65)" font-family="JetBrains Mono, monospace" font-size="10">SUBCUTANEOUS · UP TO 10 MM</text>
+
+                  <!-- Animated Photon Beam -->
+                  <defs>
+                    <linearGradient id="beamGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop id="beamStop0" offset="0%" stop-color="#FF4D3A" stop-opacity="0.88"/>
+                      <stop id="beamStop1" offset="100%" stop-color="#FF4D3A" stop-opacity="0.06"/>
+                    </linearGradient>
+                  </defs>
+                  <rect id="beamRect" x="300" y="0" width="210" height="128" fill="url(#beamGrad)" rx="4" style="transition: height 0.55s cubic-bezier(0.22,1,0.36,1), fill 0.35s ease;"/>
+                  <line id="beamDepthLine" x1="286" y1="128" x2="524" y2="128" stroke="#FF4D3A" stroke-width="2" style="transition: all 0.55s cubic-bezier(0.22,1,0.36,1);"/>
+                  <text id="beamDepthText" x="530" y="132" fill="#F5F3EE" font-family="JetBrains Mono, monospace" font-size="11" style="transition: all 0.55s cubic-bezier(0.22,1,0.36,1);">~4 mm</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="wl-video-wrap">
+              <video src="assets/currentbody/wavelengths-demo.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Series 3 wavelengths demonstration video"></video>
+            </div>
+          </div>
+        </div>
+
+        <p class="wl-footnote">
+          <sup>1</sup> Near-infrared (830nm) and deep near-infrared (1072nm) do not emit a visible colour and are invisible to the human eye because the eye cannot detect wavelengths beyond ~700nm. *See fewer lines and wrinkles and firmer, brighter, smoother skin in just 8 weeks. Proven via independent clinical testing.
+        </p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4 CLINICIAN-APPROVED PRESET MODES (#presets)
+         ===================================================================== -->
+    <section class="section-pad theme-light" id="presets">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">Four Clinician-Approved Presets</span>
+          <h2 class="section-title">One flexible mask.<br>Four <span class="serif-italic">targeted</span> protocols.</h2>
+          <p class="section-sub" style="margin-top:0.95rem;">Switch modes directly on your controller or build unlimited bespoke protocols in the CurrentBody app.</p>
+        </div>
+
+        <div class="presets-grid">
+          <article class="preset-card reveal" style="--preset-glow:rgba(255,77,58,0.4);">
+            <div class="preset-img-stage">
+              <img src="assets/currentbody/mode-red.png" alt="Advanced Anti-Ageing Red LED Mode">
+            </div>
+            <span class="preset-num">PRESET 01</span>
+            <h3>Advanced Anti-Ageing</h3>
+            <div class="preset-nm">RED 633NM · NIR 830NM · DEEP NIR 1072NM</div>
+            <p>Boosts collagen to visibly firm skin and smooth the appearance of fine lines and wrinkles.</p>
+          </article>
+
+          <article class="preset-card reveal" style="--preset-glow:rgba(130,82,255,0.34);">
+            <div class="preset-img-stage">
+              <img src="assets/currentbody/mode-purple.png" alt="Advanced Clearing Blue and Red LED Mode">
+            </div>
+            <span class="preset-num">PRESET 02</span>
+            <h3>Advanced Clearing</h3>
+            <div class="preset-nm">BLUE 415NM · RED 633NM · NIR 830NM</div>
+            <p>Calms the appearance of spots and redness and visibly reduces excess oiliness for clearer skin.</p>
+          </article>
+
+          <article class="preset-card reveal" style="--preset-glow:rgba(245,179,0,0.36);">
+            <div class="preset-img-stage">
+              <img src="assets/currentbody/mode-yellow.png" alt="Complexion Corrector Yellow LED Mode">
+            </div>
+            <span class="preset-num">PRESET 03</span>
+            <h3>Complexion Corrector</h3>
+            <div class="preset-nm">YELLOW 590NM · NIR 830NM</div>
+            <p>Soothes reactive complexions and visibly reduces redness and uneven pigmentation.</p>
+          </article>
+
+          <article class="preset-card reveal" style="--preset-glow:rgba(48,178,111,0.38);">
+            <div class="preset-img-stage">
+              <img src="assets/currentbody/mode-green.png" alt="Brighten and Balance Green LED Mode">
+            </div>
+            <span class="preset-num">PRESET 04</span>
+            <h3>Brighten &amp; Balance</h3>
+            <div class="preset-nm">GREEN 532NM · NIR 830NM</div>
+            <p>Visibly evens overall skin tone and reduces the appearance of dark spots and discolouration.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         MYDOSE™ & VERITACE® (#mydose)
+         ===================================================================== -->
+    <section class="section-pad mydose-section" id="mydose">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">Patented Personalisation</span>
+          <h2 class="section-title">Fully customisable LED<br>with <span class="serif-italic">MyDose™</span>.</h2>
+          <p class="section-sub" style="margin-top:0.9rem;">Your skin can only absorb so much light. MyDose™ ensures only the exact amount clinically proven to achieve results reaches every zone of your face.</p>
+        </div>
+
+        <div class="mydose-grid">
+          <!-- Interactive MyDose™ Calculator -->
+          <div class="mydose-builder reveal">
+            <div>
+              <span class="mono" style="color:var(--ink-muted);display:block;margin-bottom:0.65rem;">Interactive Dose Simulator · Toggle Wavelengths</span>
+              <div class="mydose-chips" id="mydoseChips"></div>
+            </div>
+
+            <div class="mydose-readout">
+              <div class="mydose-stat">
+                <div class="mydose-stat-val" id="mydoseEnergy">18.0 J/cm²</div>
+                <div class="mydose-stat-lbl">Optimal Energy Dose</div>
+              </div>
+              <div class="mydose-stat">
+                <div class="mydose-stat-val" id="mydoseDuration">10 MIN</div>
+                <div class="mydose-stat-lbl">Auto Session Length</div>
+              </div>
+              <div class="mydose-stat">
+                <div class="mydose-stat-val" id="mydoseLeds">750</div>
+                <div class="mydose-stat-lbl">Active Tested LEDs</div>
+              </div>
+            </div>
+
+            <p id="mydoseSummary" style="font-size:0.86rem;color:var(--ink-muted);line-height:1.55;">
+              Active focus: <strong>Collagen renewal, elasticity &amp; deep wrinkle smoothing</strong>. MyDose™ automatically balances energy density across all selected wavelengths.
+            </p>
+
+            <div class="mydose-steps">
+              <div class="mydose-step">
+                <span class="mydose-step-num">01</span>
+                <span><strong>Select your wavelengths &amp; placement</strong> to match your exact skin concerns and zones in the app.</span>
+              </div>
+              <div class="mydose-step">
+                <span class="mydose-step-num">02</span>
+                <span><strong>MyDose™ automatically calculates</strong> the optimal amount of light energy for every single session.</span>
+              </div>
+              <div class="mydose-step">
+                <span class="mydose-step-num">03</span>
+                <span><strong>Save and share</strong> personalised treatments with friends and family via Bluetooth® in the CurrentBody app.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mydose-media reveal">
+            <img src="assets/currentbody/mydose-face.jpg" alt="MyDose™ personalised LED facial zone mapping diagram">
+          </div>
+        </div>
+
+        <div class="veritace-strip reveal">
+          <div class="veritace-badge-num">750 / 750</div>
+          <div>
+            <h3 style="font-family:var(--font-display);font-size:1.3rem;margin-bottom:0.25rem;">Veritace® End-to-End LED Guarantee</h3>
+            <p style="font-size:0.9rem;color:var(--ink-light-muted);">MyDose™ sets the dose, and Veritace® makes sure your mask delivers it. Every single LED bulb is individually tested to guarantee it emits the exact wavelength proven in clinical research.</p>
+          </div>
+          <span class="mono" style="color:var(--ink-light-muted);border:1px solid var(--border-dark-strong);padding:0.55rem 0.9rem;border-radius:var(--radius-pill);">Verified Clinical Grade</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         PROVEN TO PERFORM — 8 REAL BEFORE & AFTERS (#results)
+         ===================================================================== -->
+    <section class="section-pad theme-light" id="results">
+      <div class="container">
+        <div class="results-toolbar reveal">
+          <div>
+            <span class="eyebrow">Proven To Perform</span>
+            <h2 class="section-title">Real LED mask <span class="serif-italic">before &amp; afters</span>.</h2>
+          </div>
+
+          <div class="filter-tabs" id="baFilters" role="tablist" aria-label="Filter results by concern">
+            <button type="button" class="filter-tab is-active" data-filter="all">All 8</button>
+            <button type="button" class="filter-tab" data-filter="anti-ageing">Anti-Ageing</button>
+            <button type="button" class="filter-tab" data-filter="tone">Tone &amp; Brightening</button>
+            <button type="button" class="filter-tab" data-filter="blemishes">Blemishes</button>
+            <button type="button" class="filter-tab" data-filter="redness">Redness</button>
+          </div>
+        </div>
+
+        <div class="ba-grid" id="baGrid"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         INDEPENDENT CLINICAL RESEARCH (#clinical — Dark Section)
+         ===================================================================== -->
+    <section class="section-pad theme-dark" id="clinical">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">Independent Clinical Testing</span>
+          <h2 class="section-title">Backed by four <span class="serif-italic">clinical</span> trials.</h2>
+          <p class="section-sub" style="margin-top:0.95rem;">Published dermatological studies, SGS laboratory reports, and ongoing university photo-ageing biopsy research.</p>
+        </div>
+
+        <div class="trials-grid">
+          <article class="trial-card reveal">
+            <div class="trial-meta">
+              <span>Trial 01 · 2026</span>
+              <span class="trial-status">Complete</span>
+            </div>
+            <h3>Wavelength Efficacy Study</h3>
+            <div class="trial-stats">
+              <div><div class="trial-stat-val">−37.1%</div><div class="trial-stat-lbl">Wrinkle volume (1072nm)</div></div>
+              <div><div class="trial-stat-val">−4.1%</div><div class="trial-stat-lbl">Pigmentation (532nm, 100% of subjects)</div></div>
+              <div><div class="trial-stat-val">−8.6%</div><div class="trial-stat-lbl">Redness (590nm)</div></div>
+            </div>
+            <p>Three 8-week (56-day) independent dermatological studies across 31–33 female subjects aged 30–45 isolating individual wavelengths: deep near-infrared (1072nm), green (532nm), and yellow (590nm).</p>
+          </article>
+
+          <article class="trial-card reveal">
+            <div class="trial-meta">
+              <span>Trial 02 · 2025</span>
+              <span class="trial-status">Complete</span>
+            </div>
+            <h3>Dermatological Efficacy Study</h3>
+            <div class="trial-stats">
+              <div><div class="trial-stat-val">+35.3%</div><div class="trial-stat-lbl">Hydration</div></div>
+              <div><div class="trial-stat-val">−20.0%</div><div class="trial-stat-lbl">Water loss</div></div>
+              <div><div class="trial-stat-val">+17.0%</div><div class="trial-stat-lbl">Firmness</div></div>
+              <div><div class="trial-stat-val">+15.4%</div><div class="trial-stat-lbl">Elasticity</div></div>
+            </div>
+            <p>56 days under dermatological control across 31 subjects using Veritace®-tested 633nm / 830nm / 1072nm LEDs (alongside Series 2 Face &amp; Neck cohort of 30 female subjects aged 40–55).</p>
+          </article>
+
+          <article class="trial-card reveal">
+            <div class="trial-meta">
+              <span>Trial 03 · 2024</span>
+              <span class="trial-status">Complete</span>
+            </div>
+            <h3>SGS Independent Testing</h3>
+            <div class="trial-stats">
+              <div><div class="trial-stat-val">+26.8%</div><div class="trial-stat-lbl">Brightness (633nm · 4 wks)</div></div>
+              <div><div class="trial-stat-val">+57.1%</div><div class="trial-stat-lbl">Elasticity (830nm · 4 wks)</div></div>
+            </div>
+            <p>35 adults evaluated over 56 days under independent SGS laboratory verification measuring 633nm red, 830nm near-infrared, and 1072nm deep near-infrared Veritace® LED performance.</p>
+          </article>
+
+          <article class="trial-card reveal">
+            <div class="trial-meta">
+              <span>Trial 04 · Ongoing</span>
+              <span class="trial-status is-ongoing">In Progress</span>
+            </div>
+            <h3>University of Manchester Photo-ageing Study</h3>
+            <div class="trial-stats">
+              <div><div class="trial-stat-val">20+</div><div class="trial-stat-lbl">Participants</div></div>
+              <div><div class="trial-stat-val">12 WKS</div><div class="trial-stat-lbl">Protocol + skin biopsies</div></div>
+            </div>
+            <p>Investigating Veritace®-tested LEDs (633nm / 830nm / 1072nm) and visible photo-ageing reversal combining clinical assessment with microscopic skin biopsy analysis.</p>
+          </article>
+        </div>
+
+        <div class="pdfs-grid reveal">
+          <span class="mono" style="color:var(--ink-light-muted);">Published Clinical Reports &amp; Peer-Reviewed Citations</span>
+          <div class="pdf-links">
+            <a href="https://cdn.shopify.com/s/files/1/3097/7858/files/CurrentBody_NIR_1072nm_Clinical_Summary.pdf?v=1792503086" target="_blank" rel="noopener noreferrer" class="pdf-link">2026 NIR 1072nm Summary <span>PDF ↗</span></a>
+            <a href="https://cdn.shopify.com/s/files/1/3097/7858/files/CurrentBody_Green_532nm_Clinical_Summary.pdf?v=1792503259" target="_blank" rel="noopener noreferrer" class="pdf-link">2026 Green 532nm Summary <span>PDF ↗</span></a>
+            <a href="https://cdn.shopify.com/s/files/1/3097/7858/files/CurrentBody_Yellow_590nm_Clinical_Summary.pdf?v=1792503353" target="_blank" rel="noopener noreferrer" class="pdf-link">2026 Yellow 590nm Summary <span>PDF ↗</span></a>
+            <a href="https://cdn.shopify.com/s/files/1/3097/7858/files/CurrentBody_Series2_LED_Face_Neck_Clinical_Summary_1.pdf?v=1792503863" target="_blank" rel="noopener noreferrer" class="pdf-link">2025 Face &amp; Neck Study <span>PDF ↗</span></a>
+            <a href="https://cdn.shopify.com/s/files/1/3097/7858/files/Series_2_SGS_Report_Veritace_LED.pdf?v=1771583471" target="_blank" rel="noopener noreferrer" class="pdf-link">2024 Series 2 SGS Report <span>PDF ↗</span></a>
+            <a href="https://cdn.shopify.com/s/files/1/3097/7858/files/Series_1_SGS_Report.pdf?v=1764259240" target="_blank" rel="noopener noreferrer" class="pdf-link">2023 Series 1 SGS Report <span>PDF ↗</span></a>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/16766484/" target="_blank" rel="noopener noreferrer" class="pdf-link">Goldberg &amp; Russell (2006) <span>PubMed ↗</span></a>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/24049929/" target="_blank" rel="noopener noreferrer" class="pdf-link">Avci et al. (2013) <span>PubMed ↗</span></a>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/19764893/" target="_blank" rel="noopener noreferrer" class="pdf-link">Sommer &amp; Zhu (2009) <span>PubMed ↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         HOW TO USE RITUAL & SERIES 3 VS SERIES 2 COMPARISON (#ritual)
+         ===================================================================== -->
+    <section class="section-pad theme-light" id="ritual">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">Ten-Minute Daily Ritual</span>
+          <h2 class="section-title">How to use your <span class="serif-italic">Series 3</span> mask.</h2>
+        </div>
+
+        <div class="ritual-grid">
+          <div class="reveal">
+            <div class="ritual-media-frame">
+              <img src="assets/generated/ritual-sanctuary.png" alt="Minimalist home spa ritual with CurrentBody Series 3 mask on travertine plinth" id="ritualPhoto">
+              <video src="assets/currentbody/how-to-use.mp4" id="ritualVideo" controls playsinline preload="metadata" style="display:none;"></video>
+            </div>
+            <div class="media-toggle">
+              <button type="button" class="mode-btn is-active" id="showRitualPhoto">Editorial View</button>
+              <button type="button" class="mode-btn" id="showRitualVideo">Watch How-To Video</button>
+            </div>
+          </div>
+
+          <ol class="ritual-steps reveal">
+            <li class="ritual-step"><span class="ritual-step-num">01</span><div><h4>Cleanse &amp; Strap On</h4><p>Cleanse and dry skin completely. Attach mask and adjust the double straps and chin strap for a close, even fit.</p></div></li>
+            <li class="ritual-step"><span class="ritual-step-num">02</span><div><h4>Connect or Pick a Preset</h4><p>Pair with the CurrentBody app via Bluetooth® for custom MyDose™ protocols or select one of the 4 preset modes.</p></div></li>
+            <li class="ritual-step"><span class="ritual-step-num">03</span><div><h4>Press &amp; Relax (10 Min)</h4><p>Hold the power button to begin your painless 10-minute session, 3–5 times a week.</p></div></li>
+            <li class="ritual-step"><span class="ritual-step-num">04</span><div><h4>Remove &amp; Wipe Clean</h4><p>Gently wipe the medical-grade silicone with a soft, damp cloth after each use. Never submerge in water.</p></div></li>
+            <li class="ritual-step"><span class="ritual-step-num">05</span><div><h4>Store Safely</h4><p>Place flat inside the included protective storage bag to safeguard the 750 LED bulbs.</p></div></li>
+            <li class="ritual-step"><span class="ritual-step-num">06</span><div><h4>Layer Skincare</h4><p>Apply CurrentBody Skin Green Tea Serum or a Hydrogel Sheet Mask to amplify hydration and visible radiance.</p></div></li>
+          </ol>
+        </div>
+
+        <!-- Inline Series 3 vs Series 2 Comparison -->
+        <div class="compare-wrap reveal" aria-label="Compare Series 3 and Series 2 masks">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Specification</th>
+                <th class="col-s3">Series 3 Multi Light LED Mask · NEW IN</th>
+                <th>Series 2 Red Light LED Mask</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Price</td><td class="col-s3">£499.99</td><td>£399.99</td></tr>
+              <tr><td>Clinically Proven Wavelengths</td><td class="col-s3">6 (633 / 830 / 1072 / 415 / 532 / 590 nm)</td><td>3 (633 / 830 / 1072 nm)</td></tr>
+              <tr><td>Veritace®-Certified LED Bulbs</td><td class="col-s3">750 LEDs</td><td>236 LEDs</td></tr>
+              <tr><td>MyDose™ Personalised Technology</td><td class="col-s3">✓ Included (App Controlled)</td><td>✕ Not included</td></tr>
+              <tr><td>Veritace® Quality Guarantee</td><td class="col-s3">✓ Every LED tested</td><td>✓ Every LED tested</td></tr>
+              <tr><td>Clinician-Approved Preset Modes</td><td class="col-s3">4 Presets + Custom Protocols</td><td>1 Anti-Ageing Preset</td></tr>
+              <tr><td>Recommended Protocol</td><td class="col-s3">10 min, 3–5× per week</td><td>10 min, 3–5× per week</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         REVIEWS (4.6 ★ · 4,419) & EXPERT Q&A (#reviews)
+         ===================================================================== -->
+    <section class="section-pad reviews-section" id="reviews">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">Verified Community Proof</span>
+          <h2 class="section-title">Rated <span class="serif-italic">4.6 out of 5</span> by 4,419 buyers.</h2>
+        </div>
+
+        <div class="reviews-summary reveal">
+          <div>
+            <div class="score-big">4.6</div>
+            <div class="stars" style="font-size:1.1rem;margin:0.35rem 0;">★★★★★</div>
+            <div class="mono" style="color:var(--ink-muted);">4,419 Reviews · 94% Recommend</div>
+          </div>
+
+          <div>
+            <div class="bar-row"><span>5 ★</span><div class="bar-track"><div class="bar-fill is-red" style="width:75%"></div></div><span>3.3k</span></div>
+            <div class="bar-row"><span>4 ★</span><div class="bar-track"><div class="bar-fill" style="width:19%"></div></div><span>819</span></div>
+            <div class="bar-row"><span>3 ★</span><div class="bar-track"><div class="bar-fill" style="width:5%"></div></div><span>164</span></div>
+            <div class="bar-row"><span>2 ★</span><div class="bar-track"><div class="bar-fill" style="width:2.2%"></div></div><span>61</span></div>
+            <div class="bar-row"><span>1 ★</span><div class="bar-track"><div class="bar-fill" style="width:1.8%"></div></div><span>57</span></div>
+          </div>
+
+          <div>
+            <div style="margin-bottom:0.85rem;">
+              <div style="display:flex;justify-content:space-between;font-size:0.8rem;margin-bottom:0.25rem;"><span>High Quality</span><span class="mono">4.8</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width:96%"></div></div>
+            </div>
+            <div style="margin-bottom:0.85rem;">
+              <div style="display:flex;justify-content:space-between;font-size:0.8rem;margin-bottom:0.25rem;"><span>Visible Results</span><span class="mono">4.6</span></div>
+              <div class="bar-track"><div class="bar-fill is-red" style="width:92%"></div></div>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:0.8rem;margin-bottom:0.25rem;"><span>Ease of Use</span><span class="mono">4.9</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width:98%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-tabs">
+          <button type="button" class="filter-tab is-active" id="tabReviewsBtn">Verified Reviews (4,419)</button>
+          <button type="button" class="filter-tab" id="tabQaBtn">Expert Q&amp;A (90)</button>
+        </div>
+
+        <div id="reviewsPanel" class="reviews-grid">
+          <article class="review-card">
+            <div class="review-head"><span class="stars">★★★★★</span><span>VERIFIED BUYER</span></div>
+            <h4>Plumper, calmer complexion in 4 weeks</h4>
+            <p>“My skin texture genuinely looks smoother and more even than it has in years. Using the Advanced Anti-Ageing preset five nights a week takes zero effort and feels wonderfully soothing.”</p>
+            <span class="mono" style="color:var(--ink-muted);">Sarah M. · Series 3</span>
+          </article>
+          <article class="review-card">
+            <div class="review-head"><span class="stars">★★★★★</span><span>VERIFIED BUYER</span></div>
+            <h4>Jawline firmness &amp; morning glow</h4>
+            <p>“Within 2–4 weeks I noticed firmer feeling skin along my cheeks and jawline, and the chin strap coverage makes a massive difference compared to rigid masks I tried previously.”</p>
+            <span class="mono" style="color:var(--ink-muted);">Claire T. · Face &amp; Neck Kit</span>
+          </article>
+          <article class="review-card">
+            <div class="review-head"><span class="stars">★★★★★</span><span>VERIFIED BUYER</span></div>
+            <h4>Customising wavelengths via MyDose™</h4>
+            <p>“Being able to blend green light on my dark spots with red and near-infrared everywhere else in one 10-minute session feels like having a dermatology clinic on my nightstand.”</p>
+            <span class="mono" style="color:var(--ink-muted);">Hannah R. · Series 3</span>
+          </article>
+          <article class="review-card">
+            <div class="review-head"><span class="stars">★★★★☆</span><span>VERIFIED BUYER</span></div>
+            <h4>Worth building the habit slowly</h4>
+            <p>“Really impressed with the liquid silicone comfort and build quality. Takes a few sessions to adjust the double straps just right so they don’t press on your forehead.”</p>
+            <span class="mono" style="color:var(--ink-muted);">David K. · Series 3</span>
+          </article>
+          <article class="review-card">
+            <div class="review-head"><span class="stars">★★★★★</span><span>VERIFIED BUYER</span></div>
+            <h4>Redness visibly reduced</h4>
+            <p>“Switching between Complexion Corrector (yellow 590nm) and Balance &amp; Brighten calmed the blotchiness across my cheeks far faster than any topical serum alone.”</p>
+            <span class="mono" style="color:var(--ink-muted);">Priya N. · Hydration Bundle</span>
+          </article>
+          <article class="review-card">
+            <div class="review-head"><span class="stars">★★☆☆☆</span><span>VERIFIED BUYER · TRANSPARENT FEEDBACK</span></div>
+            <h4>Adjust strap tension &amp; patch test first</h4>
+            <p>“Noticed minor strap pressure points and temporary purging breakouts initially on my Series 2 unit. Always start gently and follow the 24-hour sensitivity test guidelines.”</p>
+            <span class="mono" style="color:var(--ink-muted);">Verified Reviewer · Series 2 Ref.</span>
+          </article>
+        </div>
+
+        <div id="qaPanel" class="qa-list" style="display:none;">
+          <div class="qa-card">
+            <div class="qa-q">What is the irradiance and energy output of the LED mask?</div>
+            <div class="qa-a">Series 2 reference outputs deliver 30 mW/cm² providing 18 J/cm² over a 10-minute session. On Series 3, MyDose™ automatically calculates your exact optimal dose across whichever of the 6 wavelengths you choose.</div>
+            <div class="qa-author">Answered by Zubda · Beauty Tech Expert Lead</div>
+          </div>
+          <div class="qa-card">
+            <div class="qa-q">Can I use this mask alongside tretinoin or strong retinoids?</div>
+            <div class="qa-a">We recommend pausing strong prescription tretinoin for 3–6 weeks before introducing LED therapy if your skin is sensitised, and completing the 24-hour sensitivity patch test first. Always apply topical retinoids after your session on calm skin or consult your dermatologist.</div>
+            <div class="qa-author">Answered by Zubda · Beauty Tech Expert Lead</div>
+          </div>
+          <div class="qa-card">
+            <div class="qa-q">What material is the mask constructed from?</div>
+            <div class="qa-a">The mask is sculpted from flexible, NASA-grade liquid medical silicone with dual straps and a chin wrap so the 750 LED bulbs rest evenly against facial contours for consistent light delivery.</div>
+            <div class="qa-author">Answered by Zubda · Beauty Tech Expert Lead</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         ALL 13 OFFICIAL FAQS & SAFETY (#faq)
+         ===================================================================== -->
+    <section class="section-pad theme-light" id="faq">
+      <div class="container">
+        <div class="reveal">
+          <span class="eyebrow">Your Questions, Answered</span>
+          <h2 class="section-title">Everything you need<br>to <span class="serif-italic">know</span> before glowing.</h2>
+        </div>
+
+        <div class="faq-layout">
+          <div class="accordion" id="faqAccordion"></div>
+
+          <aside class="safety-panel reveal">
+            <h3>Safety, Sensitivity &amp; Manuals</h3>
+            <div>
+              <span class="mono" style="color:var(--cb-red);display:block;margin-bottom:0.4rem;">4-Step 24h Sensitivity Test</span>
+              <ol class="safety-list" style="list-style:decimal;">
+                <li>Place mask on clean inner thigh, arm, or back of hand.</li>
+                <li>Run a single 10-minute session on the lowest setting.</li>
+                <li>Wait 24 hours and monitor the skin area.</li>
+                <li>If redness or itching develops, stop use and return within 14 days for a full refund.</li>
+              </ol>
+            </div>
+
+            <div>
+              <span class="mono" style="color:var(--ink-dark);display:block;margin-bottom:0.4rem;">Contraindications</span>
+              <p>Do not use if pregnant or breastfeeding; if you have lupus, photosensitive eczema, albinism, photosensitive disorders, light-induced headaches, glaucoma or cataracts; over moles, warts, open sores or cancerous lesions; or while taking photosensitising medications (antibiotics, chemotherapy drugs, diuretics, St John's Wort, coal tar, etc.).</p>
+            </div>
+
+            <a href="https://cdn.shopify.com/s/files/1/3097/7858/files/CurrentBody_LED_S3_Mask_Jul26.pdf?v=1787582610" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-full">
+              Download User Manual (PDF) ↗
+            </a>
+          </aside>
+        </div>
+
+        <!-- Beauty Tech Journal -->
+        <div style="margin-top:5rem;" class="reveal">
+          <span class="eyebrow">Beauty Tech Journal</span>
+          <h3 style="font-family:var(--font-display);font-size:clamp(1.6rem,2.6vw,2.2rem);font-weight:600;letter-spacing:-0.025em;">Read more about red light therapy</h3>
+          <div class="journal-grid">
+            <a href="https://www.currentbody.com/blogs/beauty-tech-journal" target="_blank" rel="noopener noreferrer" class="journal-card">
+              <img src="assets/currentbody/lifestyle-mirror.png" alt="LED light therapy colour benefits">
+              <div class="journal-card-body">
+                <span class="mono" style="color:var(--cb-red);">Wavelength Guide</span>
+                <h4>LED Light Therapy Colour Benefits Explained: Red, Blue, Green &amp; Yellow</h4>
+              </div>
+            </a>
+            <a href="https://www.currentbody.com/blogs/beauty-tech-journal" target="_blank" rel="noopener noreferrer" class="journal-card">
+              <img src="assets/currentbody/hero-app-mask.png" alt="Top LED face mask benefits">
+              <div class="journal-card-body">
+                <span class="mono" style="color:var(--cb-red);">Clinical Science</span>
+                <h4>Top Proven Benefits of At-Home Red &amp; Deep Near-Infrared Light Therapy</h4>
+              </div>
+            </a>
+            <a href="https://www.currentbody.com/blogs/beauty-tech-journal" target="_blank" rel="noopener noreferrer" class="journal-card">
+              <img src="assets/currentbody/model-detail-2.png" alt="CurrentBody Series 3 vs Series 2 comparison">
+              <div class="journal-card-body">
+                <span class="mono" style="color:var(--cb-red);">Device Comparison</span>
+                <h4>CurrentBody Mask Comparison: Which Series Is Right For Your Skin?</h4>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Expert Concierge Banner -->
+        <div class="concierge-banner reveal">
+          <div>
+            <span class="mono" style="color:var(--wl-633);display:block;margin-bottom:0.4rem;">Beauty Tech Experts</span>
+            <h3 style="font-family:var(--font-display);font-size:clamp(1.5rem,2.8vw,2.2rem);font-weight:600;letter-spacing:-0.02em;">Need some help choosing your protocol?</h3>
+            <p style="color:var(--ink-light-muted);font-size:0.92rem;margin-top:0.35rem;">Chat directly with our specialist beauty tech advisors for tailored skin guidance.</p>
+          </div>
+          <button type="button" class="btn btn-accent" id="openExpertModalBtn">Talk to an Expert</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Brand Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-mark" style="color:var(--ink-light);margin-bottom:0.75rem;">
+            CurrentBody <span class="brand-mark-sub">SKIN</span>
+          </div>
+          <p style="font-size:0.86rem;color:var(--ink-light-muted);max-width:34ch;line-height:1.6;">
+            The Beauty Tech Experts. Clinical-grade LED phototherapy engineered with Veritace® and MyDose™.
+          </p>
+          <form class="newsletter-form" id="newsletterForm">
+            <label for="newsletterEmail" class="sr-only">Email address</label>
+            <input type="email" id="newsletterEmail" placeholder="Enter your email for launches" required>
+            <button type="submit" class="btn btn-accent btn-sm">Sign up</button>
+          </form>
+          <div style="display:flex;gap:0.65rem;margin-top:1.15rem;">
+            <span class="mono" style="border:1px solid var(--border-dark-strong);padding:0.4rem 0.7rem;border-radius:6px;font-size:0.62rem;">App Store</span>
+            <span class="mono" style="border:1px solid var(--border-dark-strong);padding:0.4rem 0.7rem;border-radius:6px;font-size:0.62rem;">Google Play</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#shop">Series 3 Face Mask</a></li>
+            <li><a href="#wavelengths">6 Wavelengths</a></li>
+            <li><a href="#presets">Preset Modes</a></li>
+            <li><a href="#mydose">MyDose™ Technology</a></li>
+            <li><a href="#clinical">Clinical Trials</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Support &amp; Safety</h4>
+          <ul>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="https://cdn.shopify.com/s/files/1/3097/7858/files/CurrentBody_LED_S3_Mask_Jul26.pdf?v=1787582610" target="_blank" rel="noopener noreferrer">User Guide (PDF)</a></li>
+            <li><a href="https://www.currentbody.com/pages/delivery-returns" target="_blank" rel="noopener noreferrer">Delivery &amp; Returns</a></li>
+            <li><a href="https://www.currentbody.com/pages/veritace" target="_blank" rel="noopener noreferrer">Veritace® Testing</a></li>
+            <li><a href="#reviews">Verified Reviews</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://www.currentbody.com/collections/anti-ageing-technology" target="_blank" rel="noopener noreferrer">Anti-Ageing Tech</a></li>
+            <li><a href="https://www.currentbody.com/collections/led" target="_blank" rel="noopener noreferrer">All LED Devices</a></li>
+            <li><a href="https://www.currentbody.com/blogs/beauty-tech-journal" target="_blank" rel="noopener noreferrer">Beauty Tech Journal</a></li>
+            <li><a href="https://www.currentbody.com/products/currentbody-skin-led-light-therapy-mask" target="_blank" rel="noopener noreferrer">Original Product Page ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 THE BEAUTY TECH GROUP — CURRENTBODY THE BEAUTY TECH EXPERTS</span>
+        <span>REDESIGN CONCEPT PREVIEW · SERIES 3</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Modal/Drawer Backdrop -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Slide-Out Basket Drawer -->
+  <aside class="drawer" id="basketDrawer" aria-label="Shopping basket">
+    <div class="drawer-head">
+      <h3>Your Basket (<span id="drawerCount">0</span>)</h3>
+      <button type="button" class="close-btn" data-close-overlay aria-label="Close basket">×</button>
+    </div>
+    <div class="drawer-body" id="basketItems">
+      <p style="color:var(--ink-muted);font-size:0.9rem;">Your basket is currently empty. Add the Series 3 mask or bundle to begin.</p>
+    </div>
+    <div class="drawer-foot">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;">
+        <span class="mono" style="color:var(--ink-muted);">Estimated Subtotal</span>
+        <strong style="font-family:var(--font-display);font-size:1.35rem;" id="basketSubtotal">£0.00</strong>
+      </div>
+      <button type="button" class="btn btn-primary btn-full" id="checkoutBtn">Proceed to Checkout</button>
+      <p style="font-size:0.72rem;color:var(--ink-muted);text-align:center;">Includes 14-day sensitivity test full-refund guarantee.</p>
+    </div>
+  </aside>
+
+  <!-- Compare Masks Modal -->
+  <div class="modal" id="compareModal" role="dialog" aria-modal="true" aria-labelledby="compareTitle">
+    <div class="modal-head">
+      <h3 id="compareTitle">Compare LED Masks: Series 3 vs Series 2</h3>
+      <button type="button" class="close-btn" data-close-overlay aria-label="Close modal">×</button>
+    </div>
+    <div class="modal-body" style="padding:0;">
+      <table class="compare-table" style="min-width:100%;">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th class="col-s3">Series 3 (NEW IN)</th>
+            <th>Series 2</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Price</td><td class="col-s3">£499.99</td><td>£399.99</td></tr>
+          <tr><td>Wavelengths</td><td class="col-s3">6 (633 / 830 / 1072 / 415 / 532 / 590nm)</td><td>3 (633 / 830 / 1072nm)</td></tr>
+          <tr><td>Veritace® LEDs</td><td class="col-s3">750 LEDs</td><td>236 LEDs</td></tr>
+          <tr><td>MyDose™ Control</td><td class="col-s3">✓ Included</td><td>✕ No</td></tr>
+          <tr><td>Veritace® Tested</td><td class="col-s3">✓ Yes</td><td>✓ Yes</td></tr>
+          <tr><td>Preset Modes</td><td class="col-s3">4 Clinician-Approved</td><td>1 Anti-Ageing</td></tr>
+          <tr><td>Session Protocol</td><td class="col-s3">10 min, 3–5×/week</td><td>10 min, 3–5×/week</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Talk to an Expert Modal -->
+  <div class="modal" id="expertModal" role="dialog" aria-modal="true" aria-labelledby="expertTitle">
+    <div class="modal-head">
+      <h3 id="expertTitle">Talk to a Beauty Tech Expert</h3>
+      <button type="button" class="close-btn" data-close-overlay aria-label="Close modal">×</button>
+    </div>
+    <div class="modal-body">
+      <p style="font-size:0.9rem;color:var(--ink-muted);margin-bottom:1.25rem;">Tell us about your skin goals (anti-ageing, pigmentation, redness, or breakouts) and our CurrentBody advisory team will recommend your ideal MyDose™ protocol.</p>
+      <form id="expertForm" style="display:flex;flex-direction:column;gap:0.85rem;">
+        <input type="text" placeholder="Your name" required style="padding:0.8rem 1rem;border:1px solid var(--border-light-strong);border-radius:8px;background:#fff;">
+        <input type="email" placeholder="Your email address" required style="padding:0.8rem 1rem;border:1px solid var(--border-light-strong);border-radius:8px;background:#fff;">
+        <textarea rows="3" placeholder="Tell us your primary skin concern..." required style="padding:0.8rem 1rem;border:1px solid var(--border-light-strong);border-radius:8px;background:#fff;resize:vertical;"></textarea>
+        <button type="submit" class="btn btn-primary btn-full">Request Protocol Advice</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
