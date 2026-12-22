@@ -165,9 +165,11 @@ _iub.csConfiguration = {"lang":"en","preferenceCookie":{"expireAfter":180},"site
 
   /* Full-bleed transparent-cutout Hero Reveal Canvas over Lando topographic contours */
   .gl-canvas[data-gl="head"] {
-    position: relative !important;
-    width: 100% !important;
-    height: 100% !important;
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100svh !important;
+    z-index: 10 !important;
   }
   #cbHeroReveal {
     position: absolute;
