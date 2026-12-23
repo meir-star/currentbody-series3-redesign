@@ -2135,7 +2135,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Brier;
-  src: url("/mirror/cdn.prod.website-files.com/67b5a02dc5d338960b17a7e9/67b6113a220f85ad6497495a_Brier-Bold.woff2") format("woff2");
+  src: url("../67b6113a220f85ad6497495a_Brier-Bold.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -2143,7 +2143,7 @@ textarea.w-input, textarea.w-select {
 
 @font-face {
   font-family: Mona Sans Variable;
-  src: url("/mirror/cdn.prod.website-files.com/67b5a02dc5d338960b17a7e9/67bc6274c5b4108b123aa4d5_MonaSans-VariableFont_wdth%2Cwght.woff2") format("woff2");
+  src: url("../67bc6274c5b4108b123aa4d5_MonaSans-VariableFont_wdth%2Cwght.woff2") format("woff2");
   font-weight: 200 900;
   font-style: normal;
   font-display: swap;
@@ -4163,7 +4163,7 @@ blockquote {
 
 .helmet-grid-item-reveal-img {
   clip-path: ellipse(100% 0% at 50% 0);
-  background-image: url("/mirror/cdn.prod.website-files.com/67b5a02dc5d338960b17a7e9/68ea48448e634fcc425b0e28_transp.webp");
+  background-image: url("../68ea48448e634fcc425b0e28_transp.webp");
   background-position: 50%;
   background-size: cover;
   width: 100%;
@@ -5320,7 +5320,7 @@ blockquote {
 }
 
 .on-t-hero-stats-ui-img-fill {
-  background-image: url("/mirror/cdn.prod.website-files.com/67b5a02dc5d338960b17a7e9/67d864ec2ce7efa1414e36a6_ln4-ui-pattern.webp");
+  background-image: url("../67d864ec2ce7efa1414e36a6_ln4-ui-pattern.webp");
   background-position: 50%;
   background-repeat: no-repeat;
   background-size: auto 130%;
@@ -6147,7 +6147,7 @@ blockquote {
 }
 
 .menu-img-no-blend.is-2 {
-  background-image: url("/mirror/cdn.prod.website-files.com/67b5a02dc5d338960b17a7e9/67d963fb414eee985ba72cb6_pre-f1-car-img.webp");
+  background-image: none;
 }
 
 .nav-menu-img-w {
@@ -6198,7 +6198,7 @@ blockquote {
 }
 
 .menu-img-top.is-2 {
-  background-image: url("/mirror/cdn.prod.website-files.com/67b5a02dc5d338960b17a7e9/67d963fb414eee985ba72cb6_pre-f1-car-img.webp");
+  background-image: none;
 }
 
 .nav-menu-w {
@@ -6380,7 +6380,7 @@ blockquote {
 .nav-menu-bg {
   z-index: -1;
   opacity: .12;
-  background-image: url("/mirror/cdn.prod.website-files.com/67b5a02dc5d338960b17a7e9/67dbeb1e708b818bc15a8d17_blobs_nav.svg");
+  background-image: url("../67dbeb1e708b818bc15a8d17_blobs_nav.svg");
   background-position: 50%;
   background-repeat: repeat-x;
   background-size: auto 170%;
@@ -6493,7 +6493,7 @@ blockquote {
 }
 
 .off-t-hero-img {
-  background-image: url("/mirror/cdn.prod.website-files.com/67b5a02dc5d338960b17a7e9/67dc366b25025ea1a39995c4_ln4-off-t-hero-img.webp");
+  background-image: url("../67dc366b25025ea1a39995c4_ln4-off-t-hero-img.webp");
   background-position: 50%;
   background-repeat: no-repeat;
   background-size: cover;
@@ -6784,7 +6784,7 @@ blockquote {
 .part-i-video-w {
   z-index: 10;
   aspect-ratio: 68.25 / 36.5625;
-  background-image: url("/mirror/d3e54v103j8qbb.cloudfront.net/img/background-image.svg");
+  background-image: url("../../../d3e54v103j8qbb.cloudfront.net/img/background-image.svg");
   background-position: 50%;
   background-repeat: no-repeat;
   background-size: cover;
